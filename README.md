@@ -9,7 +9,9 @@
 ![Dipendenze](https://img.shields.io/badge/dipendenze-nessuna-brightgreen)
 ![File singolo](https://img.shields.io/badge/file-singolo-informational)
 
-Storia e uso dell'abaco in un unico file HTML, Machina N° 022 della serie OFFICINA DEGLI ENIGMI. Pubblico: dagli 11 anni circa. Nessuna rete, nessun cookie; `localStorage` solo in `try/catch` (esercizi risolti).
+Storia e uso dell'abaco in un unico file HTML, Machina N° 022 della serie OFFICINA DEGLI ENIGMI. Pubblico Nessuna rete, nessun cookie; `localStorage` solo in `try/catch` (esercizi risolti).
+
+[Puoi usarlo qui](https://tagtthespellcaster.github.io/Abacus/)
 
 ## Schede
 
